@@ -1,7 +1,7 @@
 | [home page](https://cmustudent.github.io/tswd-portfolio-templates/) | [critique by design](critique-by-design) | [final project I](final-project-part-one) | [final project II](final-project-part-two) | [final project III](final-project-part-three) |
 
 # The final data story
-(https://carnegiemellon.shorthandstories.com/snowbound-winter-on-the-way-to-campus/index.html)
+#(https://carnegiemellon.shorthandstories.com/snowbound-winter-on-the-way-to-campus/index.html)
 
 # Changes made since Part II
 > The biggest change between Part II and the final story was in what the story claims. My Part I outline assumed that "every way of getting to campus fails at once" in winter. The real data did not support that. Campus-area buses were on time about 57% of the time in October and about 63% in January, so winter is not their worst season, while crashes on snowy and icy roads rose from almost none to about 136 a month and 311 snow and ice requests rose from about 64 to about 1,220. The final story is built around that contrast: the hardest part of a winter commute is the walk to the stop and the drive, not the wait.
